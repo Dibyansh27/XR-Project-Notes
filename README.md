@@ -30,7 +30,7 @@ The [ET5 recorder](https://github.com/Dibyansh27/ET5-Research-Recorder) is a sep
 
 A four-person Unity project exploring navigation and feedback in a 3D survival game. In normal and zombie modes, characters move between patrol and pursuit. The scene and UI coordinate level changes, pickups, a minimap, timed objectives and end states.
 
-Our coursework builds on the existing [Living Dead game by Aayush](https://aayush21.itch.io/living-dead). The team project is presented here as a study of the game systems. Original game materials belong to their respective creators.
+Our coursework builds on the existing [Living Dead game by Ayush Gangwar](https://aayush21.itch.io/living-dead). The team project is presented here as a study of the game systems. Original game materials belong to their respective creators.
 
 ## AR Shooting Game
 
